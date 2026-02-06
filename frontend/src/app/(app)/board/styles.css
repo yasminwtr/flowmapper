@@ -1,0 +1,15 @@
+.custom-select-modern .ant-select-selector {
+    border-radius: 8px !important;
+    border-color: #e5e7eb !important;
+    box-shadow: none !important;
+}
+
+.custom-select-modern .ant-select-selection-placeholder {
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.ant-select-focused .ant-select-selector {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1) !important;
+}
